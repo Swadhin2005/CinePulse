@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production & Build outputs
+dist/
+dist-ssr/
+build/
+
+# Environment variables & Local configuration
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.vercel/
+
