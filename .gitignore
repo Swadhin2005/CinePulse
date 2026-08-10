@@ -1,23 +1,47 @@
 # Dependencies
 node_modules/
+.pnp
+.pnp.js
+
+# Testing & Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
 # Production & Build outputs
-dist/
-dist-ssr/
+dist
+dist-ssr
 build/
+*.tsbuildinfo
 
-# Environment variables & Local configuration
+# Environment variables & Local configuration (DO NOT PUSH API KEYS TO GIT)
 .env
 .env.local
-.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
 
-# Logs
-*.log
-
-# Editor & OS files
-.vscode/
+# Editor & System files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 .DS_Store
 Thumbs.db
+
+# Temporary & Cache directories
+.cache/
+.vite/
 .vercel/
+tmp/
 

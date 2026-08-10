@@ -56,7 +56,7 @@
 ## 📂 Project Structure
 
 ```
-react-movies-main/
+CinePulse/
 ├── public/                     # Static public assets (logos, background images, hero assets)
 │   ├── hero-bg.png
 │   ├── hero.png
@@ -85,6 +85,7 @@ react-movies-main/
 ├── vercel.json                 # Vercel deployment & routing configuration
 └── vite.config.js              # Vite bundler configuration
 ```
+
 
 
 ---

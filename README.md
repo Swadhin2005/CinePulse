@@ -66,7 +66,7 @@
 ## 📂 Project Directory Structure
 
 ```text
-react-movies-main/
+CinePulse/
 ├── public/                     # Static assets & icons
 │   ├── hero-bg.png
 │   ├── hero.png
@@ -91,6 +91,7 @@ react-movies-main/
 ├── PROJECT_DESCRIPTION.md      # Detailed technical architecture specification
 ├── package.json                # Dependency manifest & npm scripts
 ├── README.md                   # Developer documentation & setup guide
+├── vercel.json                 # Vercel deployment & routing configuration
 └── vite.config.js              # Vite bundler configuration
 ```
 
@@ -230,4 +231,3 @@ vercel --prod
 - Data provided by **[The Movie Database (TMDB)](https://www.themoviedb.org/)**.
 - Analytics backend powered by **[Appwrite Cloud](https://appwrite.io/)**.
 - Built with ❤️ using **React** & **Tailwind CSS**.
-
